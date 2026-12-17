@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 Hola, soy Adrián
 pepe
+=======
+Adios.........
+>>>>>>> dc7efe2eb6e71c9cd508be64639196f5a9f5064e
